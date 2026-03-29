@@ -1,0 +1,4 @@
+channel,rssi,band,security_type,cipher_count,max_bitrate,vendor_known,label
+6,-43,2,2,4,866,1,0
+1,-28,2,0,1,54,0,1
+36,-51,5,2,4,1200,1,0
